@@ -1,0 +1,8 @@
+SpeechRecognition>=3.8
+pyttsx3>=2.90
+pyjokes>=0.6.0
+PyAudio>=0.2.11
+# On Windows, installing PyAudio via pip may fail. Use pipwin: pip install pipwin; pipwin install pyaudio
+# Optional fallback TTS support via Windows SAPI (pywin32). If pyttsx3 fails to speak, installing
+# pywin32 can enable the SAPI fallback used by `main.py`:
+# pip install pywin32
