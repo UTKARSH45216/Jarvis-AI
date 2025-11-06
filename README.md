@@ -12,9 +12,9 @@ A Python-based voice assistant built by **Utkarsh Avasthi** that can recognize s
 - Python  
 - SpeechRecognition  
 - pyttsx3  
-- OpenAI API (optional for smarter replies)
 
 ## 🚀 How to Run
 ```bash
 pip install -r requirements.txt
 python jarvis.py
+
